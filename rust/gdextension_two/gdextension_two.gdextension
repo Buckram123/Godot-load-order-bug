@@ -1,0 +1,14 @@
+[configuration]
+entry_symbol = "gdext_rust_init"
+compatibility_minimum = 4.5
+reloadable = true
+
+[libraries]
+linux.debug.x86_64 =     "res://rust/target/debug/libgdextension_two.so"
+linux.release.x86_64 =   "res://rust/target/release/libgdextension_two.so"
+windows.debug.x86_64 =   "res://rust/target/debug/gdextension_two.dll"
+windows.release.x86_64 = "res://rust/target/release/gdextension_two.dll"
+macos.debug =            "res://rust/target/debug/libgdextension_two.dylib"
+macos.release =          "res://rust/target/release/libgdextension_two.dylib"
+macos.debug.arm64 =      "res://rust/target/debug/libgdextension_two.dylib"
+macos.release.arm64 =    "res://rust/target/release/libgdextension_two.dylib"

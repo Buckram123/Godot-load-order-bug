@@ -1,0 +1,2 @@
+[env]
+GODOT4_GDEXTENSION_JSON = { value = "../extension_api.json", relative = true }
